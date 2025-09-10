@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bekeres.css">
+    <script src="bekeres.js"></script>
+    <title>Adatok</title>
+</head>
+<body>
+            <fieldset>
+                <legend>Adatok</legend>
+                <div class="bemenet">
+                    <input type="text"  id="nev" placeholder="Név">
+                    <input type="text"  id="iranyitoszam" placeholder="Irányítószám">
+                    <input type="text"  id="varos" placeholder="Város">
+                    <input type="text"  id="kozterulet" placeholder="Közterület">
+                    <input type="text"  id="hazszam" placeholder="Házszám">
+                    <input type="button" value="Küldés" onclick="kuldes()">
+                    <input type="button" value="Törlés" onclick="torles()">
+                </div>
+            </fieldset>
+    
+    <div id="adatok">
+        <p >Név:<span id="nev-space"></span></p>
+        <p >Irányítószám: <span id="iszam-space"></span></p>
+        <p >Város: <span id="varos-space"></span></p>
+        <p >Utca:<span id="kozterulet-space"></span></p>
+        <p >Házszám: <span id="hazszam-space"></span></p>
+        <p id="szoveg-space"></p>
+    </div>
+</body>
+</html>
